@@ -1,0 +1,1 @@
+- 2026-11-28 refactor: split module for clarity
