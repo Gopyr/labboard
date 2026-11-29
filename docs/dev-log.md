@@ -1,1 +1,2 @@
 - 2026-11-28 refactor: split module for clarity
+- 2026-11-29 refactor: flatten nested conditionals
